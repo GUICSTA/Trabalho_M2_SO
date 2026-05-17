@@ -9,7 +9,7 @@ using namespace std;
 using steady_clock = chrono::steady_clock;
 
 enum PhilosState { PENS, FOME, COME };
-
+//asdasd
 string stateToStr(PhilosState s){
     switch(s){
         case PENS: return "PENS";
