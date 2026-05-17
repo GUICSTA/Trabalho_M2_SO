@@ -13,7 +13,6 @@ enum BarberState { DORME, ATENDE };
 string barberToStr(BarberState s){
     return (s==DORME) ? "DORME" : "ATENDE";
 }
-//asdasd
 // random helper
 int rand_between(int lo, int hi){
     thread_local std::mt19937 rng(
